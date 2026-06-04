@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ricardo Isaac Quijada Bonilla | Técnico en Soldadura</title>
+  <meta name="description" content="Portafolio profesional de Ricardo Isaac Quijada Bonilla, Técnico en Soldadura graduado del IPTA, apasionado por la electrónica y la tecnología." />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a class="nav-logo" href="#inicio">
+        <span class="logo-bracket">&lt;</span>RQ<span class="logo-bracket">/&gt;</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio"    class="nav-link">Inicio</a></li>
+        <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+        <li><a href="#formacion" class="nav-link">Formación</a></li>
+        <li><a href="#intereses" class="nav-link">Intereses</a></li>
+        <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+        <li><a href="#galeria"  class="nav-link">Galería</a></li>
+        <li><a href="#contacto" class="nav-link nav-cta">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <!-- Fondo decorativo -->
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="circuit-lines" aria-hidden="true">
+      <svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+        <line x1="0" y1="150" x2="200" y2="150" class="cline"/><circle cx="200" cy="150" r="4" class="cdot"/>
+        <line x1="200" y1="150" x2="200" y2="300" class="cline"/>
+        <line x1="200" y1="300" x2="400" y2="300" class="cline"/><circle cx="400" cy="300" r="4" class="cdot"/>
+        <line x1="600" y1="80"  x2="800" y2="80"  class="cline"/><circle cx="600" cy="80"  r="4" class="cdot"/>
+        <line x1="600" y1="80"  x2="600" y2="200" class="cline"/>
+        <line x1="0"   y1="450" x2="150" y2="450" class="cline"/><circle cx="150" cy="450" r="4" class="cdot"/>
+        <line x1="150" y1="450" x2="150" y2="550" class="cline"/>
+        <line x1="650" y1="500" x2="800" y2="500" class="cline"/><circle cx="650" cy="500" r="4" class="cdot"/>
+        <line x1="650" y1="400" x2="650" y2="500" class="cline"/>
+      </svg>
+    </div>
+
+    <div class="hero-container">
+      <!-- Foto -->
+      <div class="hero-photo-wrap fade-in" style="--delay:0.1s">
+        <div class="photo-ring" aria-hidden="true"></div>
+        <img src="imagen.jpeg" alt="Ricardo Isaac Quijada Bonilla" class="hero-photo" />
+        <div class="photo-badge">
+          <span class="badge-dot" aria-hidden="true"></span>Disponible
+        </div>
+      </div>
+
+      <!-- Texto -->
+      <div class="hero-text">
+        <p class="hero-tag fade-in" style="--delay:0.2s">
+          <span class="tag-line" aria-hidden="true"></span>
+          Técnico Certificado · IPTA
+        </p>
+        <h1 class="hero-name fade-in" style="--delay:0.3s">
+          Ricardo Isaac<br /><span class="name-accent">Quijada Bonilla</span>
+        </h1>
+        <p class="hero-age fade-in" style="--delay:0.4s">
+          <span class="age-chip">23 años</span>
+          <span class="age-chip">La Arena, Chitré</span>
+          <span class="age-chip">Panamá 🇵🇦</span>
+        </p>
+        <p class="hero-phrase fade-in" style="--delay:0.5s">
+          "Técnico en Soldadura apasionado por la electrónica<br class="br-desktop" /> y la tecnología."
+        </p>
+        <div class="hero-actions fade-in" style="--delay:0.6s">
+          <a href="#contacto" class="btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+            Contáctame
+          </a>
+          <a href="#sobre-mi" class="btn-secondary">Ver más</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint" aria-hidden="true">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE MÍ ===== -->
+  <section class="section" id="sobre-mi">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 01</span>
+        <h2 class="section-title">Sobre <span class="accent">mí</span></h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            Hola, soy <strong>Ricardo Isaac Quijada Bonilla</strong>, oriundo de <strong>La Arena de Chitré</strong>, en la provincia de Herrera, Panamá. Soy graduado del <strong>Instituto Profesional y Técnico de Azuero (IPTA)</strong> como Técnico en Soldadura, una formación que me dotó de precisión, disciplina y habilidades técnicas que aplico cada día.
+          </p>
+          <p>
+            Más allá del taller, mi curiosidad me lleva al fascinante mundo de la <strong>electrónica</strong>: desde el análisis de circuitos hasta la experimentación con componentes, disfruto entender cómo funciona la tecnología desde adentro. Esta pasión me impulsa a seguir aprendiendo y a explorar áreas como la programación y la automatización industrial.
+          </p>
+          <p>
+            Mi meta es seguir creciendo profesionalmente, combinando mi formación técnica con las nuevas tecnologías para convertirme en un profesional completo e innovador dentro del sector industrial y tecnológico.
+          </p>
+        </div>
+
+        <div class="about-stats reveal" style="--delay:0.15s">
+          <div class="stat-card glass">
+            <span class="stat-num">1</span>
+            <span class="stat-label">Título técnico</span>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-num">+2</span>
+            <span class="stat-label">Años de práctica</span>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-num">∞</span>
+            <span class="stat-label">Curiosidad tecnológica</span>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Compromiso</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FORMACIÓN ===== -->
+  <section class="section section-dark" id="formacion">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 02</span>
+        <h2 class="section-title">Formación <span class="accent">Académica</span></h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="edu-wrapper">
+        <div class="edu-card glass reveal">
+          <div class="edu-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3.33 3 8.67 3 12 0v-5"/>
+            </svg>
+          </div>
+          <div class="edu-content">
+            <div class="edu-institution">IPTA</div>
+            <div class="edu-full">Instituto Profesional y Técnico de Azuero</div>
+            <div class="edu-degree">Técnico en Soldadura</div>
+            <div class="edu-meta">
+              <span class="edu-chip edu-chip-green">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+                Graduado
+              </span>
+              <span class="edu-chip">Herrera, Panamá</span>
+            </div>
+            <p class="edu-desc">
+              Formación técnica especializada en procesos de soldadura industrial, lectura de planos, seguridad laboral y control de calidad en uniones metálicas.
+            </p>
+          </div>
+        </div>
+
+        <!-- Línea de tiempo futura -->
+        <div class="edu-future reveal" style="--delay:0.2s">
+          <div class="future-line" aria-hidden="true"></div>
+          <div class="future-dot" aria-hidden="true"></div>
+          <p class="future-text">
+            <span class="accent">Próximo paso:</span> Continuar formación en electrónica, programación y automatización industrial.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INTERESES ===== -->
+  <section class="section" id="intereses">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 03</span>
+        <h2 class="section-title">Mis <span class="accent">Intereses</span></h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="interests-grid">
+
+        <div class="interest-card glass reveal" style="--delay:0s">
+          <div class="interest-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="2" y="7" width="3" height="10" rx="1"/>
+              <rect x="9" y="4" width="3" height="16" rx="1"/>
+              <rect x="16" y="9" width="3" height="8" rx="1"/>
+              <path d="M5 12h4M12 12h4"/>
+            </svg>
+          </div>
+          <h3>Electrónica</h3>
+          <p>Análisis de circuitos, componentes electrónicos y sistemas de control básico.</p>
+          <div class="card-glow" aria-hidden="true"></div>
+        </div>
+
+        <div class="interest-card glass reveal" style="--delay:0.1s">
+          <div class="interest-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <path d="M8 21h8M12 17v4"/>
+              <path d="M7 8l3 3-3 3M13 14h4"/>
+            </svg>
+          </div>
+          <h3>Tecnología</h3>
+          <p>Exploración de nuevas herramientas digitales, hardware y tendencias del sector tech.</p>
+          <div class="card-glow" aria-hidden="true"></div>
+        </div>
+
+        <div class="interest-card glass reveal" style="--delay:0.2s">
+          <div class="interest-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+            </svg>
+          </div>
+          <h3>Programación</h3>
+          <p>Interés creciente en lógica de programación, automatización y scripting básico.</p>
+          <div class="card-glow" aria-hidden="true"></div>
+        </div>
+
+        <div class="interest-card glass reveal" style="--delay:0.3s">
+          <div class="interest-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/>
+            </svg>
+          </div>
+          <h3>Innovación</h3>
+          <p>Mentalidad orientada a encontrar soluciones creativas a problemas técnicos complejos.</p>
+          <div class="card-glow" aria-hidden="true"></div>
+        </div>
+
+        <div class="interest-card glass reveal" style="--delay:0.4s">
+          <div class="interest-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+            </svg>
+          </div>
+          <h3>Aprendizaje continuo</h3>
+          <p>Compromiso constante con la formación, la actualización y el desarrollo profesional.</p>
+          <div class="card-glow" aria-hidden="true"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HABILIDADES ===== -->
+  <section class="section section-dark" id="habilidades">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 04</span>
+        <h2 class="section-title">Mis <span class="accent">Habilidades</span></h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-item reveal" style="--delay:0s">
+          <div class="skill-header">
+            <span class="skill-name">Soldadura Industrial</span>
+            <span class="skill-pct">90%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="Soldadura Industrial 90%">
+            <div class="skill-fill" data-pct="90"></div>
+          </div>
+        </div>
+
+        <div class="skill-item reveal" style="--delay:0.1s">
+          <div class="skill-header">
+            <span class="skill-name">Electrónica Básica</span>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Electrónica Básica 70%">
+            <div class="skill-fill" data-pct="70"></div>
+          </div>
+        </div>
+
+        <div class="skill-item reveal" style="--delay:0.2s">
+          <div class="skill-header">
+            <span class="skill-name">Resolución de Problemas</span>
+            <span class="skill-pct">85%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Resolución de Problemas 85%">
+            <div class="skill-fill" data-pct="85"></div>
+          </div>
+        </div>
+
+        <div class="skill-item reveal" style="--delay:0.3s">
+          <div class="skill-header">
+            <span class="skill-name">Trabajo en Equipo</span>
+            <span class="skill-pct">88%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Trabajo en Equipo 88%">
+            <div class="skill-fill" data-pct="88"></div>
+          </div>
+        </div>
+
+        <div class="skill-item reveal" style="--delay:0.4s">
+          <div class="skill-header">
+            <span class="skill-name">Aprendizaje Tecnológico</span>
+            <span class="skill-pct">80%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Aprendizaje Tecnológico 80%">
+            <div class="skill-fill" data-pct="80"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERÍA ===== -->
+  <section class="section" id="galeria">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 05</span>
+        <h2 class="section-title">Mi <span class="accent">Galería</span></h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-placeholder glass reveal" style="--delay:0s">
+          <div class="gp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15l-5-5L5 21"/>
+            </svg>
+          </div>
+          <p>Proyecto de soldadura</p>
+          <span>Próximamente</span>
+        </div>
+        <div class="gallery-placeholder glass reveal" style="--delay:0.1s">
+          <div class="gp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15l-5-5L5 21"/>
+            </svg>
+          </div>
+          <p>Circuitos electrónicos</p>
+          <span>Próximamente</span>
+        </div>
+        <div class="gallery-placeholder glass reveal" style="--delay:0.2s">
+          <div class="gp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15l-5-5L5 21"/>
+            </svg>
+          </div>
+          <p>Trabajos técnicos</p>
+          <span>Próximamente</span>
+        </div>
+        <div class="gallery-placeholder glass reveal" style="--delay:0.3s">
+          <div class="gp-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <path d="M21 15l-5-5L5 21"/>
+            </svg>
+          </div>
+          <p>Proyectos personales</p>
+          <span>Próximamente</span>
+        </div>
+      </div>
+
+      <p class="gallery-note reveal">
+        Esta sección se irá completando con fotos de proyectos y trabajos técnicos realizados.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="section section-dark" id="contacto">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// 06</span>
+        <h2 class="section-title">Ponte en <span class="accent">Contacto</span></h2>
+        <div class="title-line" aria-hidden="true"></div>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-info reveal">
+          <h3>¡Hablemos!</h3>
+          <p>¿Tienes un proyecto, oportunidad o simplemente quieres conversar sobre tecnología? Escríbeme, con gusto respondo.</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="ci-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <span>La Arena de Chitré, Herrera, Panamá</span>
+            </div>
+            <div class="contact-item">
+              <div class="ci-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7a2 2 0 0 1 1.72 2.03z"/>
+                </svg>
+              </div>
+              <span>Disponible para hablar</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form glass reveal" id="contact-form" style="--delay:0.15s" novalidate>
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" autocomplete="name" required />
+          </div>
+          <div class="form-group">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="tu@correo.com" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full" id="submit-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            <span id="btn-text">Enviar mensaje</span>
+          </button>
+          <div class="form-feedback" id="form-feedback" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a class="nav-logo" href="#inicio">
+          <span class="logo-bracket">&lt;</span>RQ<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p class="footer-copy">
+          © 2025 Ricardo Isaac Quijada Bonilla · Diseñado con <span aria-label="corazón">♥</span> en Panamá
+        </p>
+        <a href="#inicio" class="back-top" aria-label="Volver arriba">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
